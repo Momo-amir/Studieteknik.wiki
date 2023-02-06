@@ -4,3 +4,17 @@
 
 ### Markdown [turtorial](https://www.markdowntutorial.com/)
 
+[Paragraphs](https://imgur.com/D7WM9ph)
+
+[Lists](https://imgur.com/AHABo7j)
+
+[Link](https://imgur.com/1veEEhQ)
+
+[Images](https://imgur.com/J5gpmQr)
+
+[Blockquotes](https://imgur.com/yeZDiCs)
+
+
+
+
+
