@@ -4,19 +4,17 @@
 
 ### Markdown [turtorial](https://www.markdowntutorial.com/)
 
-[Paragraphs](https://imgur.com/D7WM9ph)
+* [Paragraphs](https://imgur.com/D7WM9ph)
 
-[Lists](https://imgur.com/AHABo7j)
+* [Lists](https://imgur.com/AHABo7j)
 
-[Link](https://imgur.com/1veEEhQ)
+* [Link](https://imgur.com/1veEEhQ)
 
-[Images](https://imgur.com/J5gpmQr)
+* [Images](https://imgur.com/J5gpmQr)
 
-[Blockquotes](https://imgur.com/yeZDiCs)
+* [Blockquotes](https://imgur.com/yeZDiCs)
 
-
-
-### [My Board](https://github.com/users/Momo-amir/projects/2/views/1)
+[My Board](https://github.com/users/Momo-amir/projects/2/views/1)
 
 
 
