@@ -18,7 +18,7 @@
 
 
 Softwareudviklingsmodeller:
-* Besvar her...
+* [Wireframe](https://i.imgur.com/vdjM4nJ.png)
 
 User story for søgemaskinen for H1:forløb:  
 * Besvar her... 
