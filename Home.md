@@ -17,6 +17,12 @@
 [My Board](https://github.com/users/Momo-amir/projects/2/views/1)
 
 
+Softwareudviklingsmodeller:
+* Besvar her...
+
+User story for søgemaskinen for H1:forløb: 
+*Besvar her... 
+
 
 
 
