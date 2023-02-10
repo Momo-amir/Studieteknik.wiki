@@ -22,6 +22,6 @@ Softwareudviklingsmodeller:
 
 User story for søgemaskinen for H1:forløb:  
 * [User story](https://i.imgur.com/oOy0lsR.png)
-
+* [Use Case documentation] (https://github.com/Momo-amir/Studieteknik/wiki/Use-case-description)
 
 
